@@ -1,0 +1,5 @@
+{
+  "name": "AI Golf Swing Analyzer",
+  "description": "Upload a video of your golf swing to get an AI-powered analysis of your performance, including estimated distance, speed, and personalized feedback.",
+  "requestFramePermissions": []
+}
